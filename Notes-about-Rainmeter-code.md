@@ -34,4 +34,5 @@ Rainmeter is open source software distributed free of charge under the terms of 
 |`^([\s\S]+)$`|✔|✔|6|0|
 |`(?s)(?(?=.).+)`||✔|8|0|
 
-`U` of `(?siU)` prevent a backtracking.
+`U` of `(?siU)` prevent a backtracking.  
+You can see the steps with **Regex debugger** on [https://regex101.com/](https://regex101.com/)
