@@ -6,8 +6,11 @@ Measure=WebParser
 URL=https://example.com/
 RegExp=
 ```
-##### What is the best Regular expression for RegExp= to get whole contents.
-**1. Testing site** [https://regex101.com/](https://regex101.com/)  
+### What is the best Regular expression for RegExp= to get whole contents.
+
+**1. Testing site**
+ [https://regex101.com/](https://regex101.com/)  
+ `REGEX FLAGS: none`
 
 **2. sample text** (300 byte)
 ```
