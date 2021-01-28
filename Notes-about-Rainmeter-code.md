@@ -6,7 +6,7 @@ Measure=WebParser
 URL=https://example.com/
 RegExp=
 ```
-### What is the best Regular expression for RegExp= to fetch the whole contents.
+### What is the best Regular expression for RegExp= to fetch the whole contents?
 
 **1. Testing site**
  [https://regex101.com/](https://regex101.com/)  
