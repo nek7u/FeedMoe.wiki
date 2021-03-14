@@ -1,6 +1,7 @@
 ### Keyword filtering
 examples
 
+#### Exclude filter
 ```ini
 ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:trump|biden|covid|vaccine)\b.*":"" , "(?si)^.*?\b(?:murder|kill)(?:d|ed|er|ing|s)?\b.*":""
 
