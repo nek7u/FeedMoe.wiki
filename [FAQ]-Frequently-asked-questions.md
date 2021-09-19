@@ -122,6 +122,7 @@ While loading, if the `<link>` does not match `https://something.example.com/`, 
 ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
 ```  
 The value `example.com` is modifyed to `example\.com`, `.` needs to be escaped with `\` as a regular expression.  
+> :bulb: If the `title` or `link` value is blank by substituting, FeedMoe skin does not load the `item`.  
 
 **Q: How to manage a `Keyword filtering`?**  
 **A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki/[Guide]-Keyword-filtering)    
@@ -134,7 +135,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq03.png)  
 1. Open the `FeedMoe\@Resources\lang\en-US.inc` (Your Language file) with text editor
 2. You can modify the `LC_FONT_NAME1` ~ `LC_FONT_NAME5` values.  
-> :bulb:  Specify a font `Family` name. See also [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
+> :bulb: Specify a font `Family` name. See also [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 
 　
 ## 💦 Troubleshooting
