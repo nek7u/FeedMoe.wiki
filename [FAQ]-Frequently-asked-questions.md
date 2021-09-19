@@ -152,7 +152,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 -->
 
 　
-## :bulb: Features
+## 💡 Features
 
 **Q: How do I know the number of articles in the feed?**  
 **A:** Make the `Tooltips` checked in the context menu, then you can see the number of articles.  
