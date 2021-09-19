@@ -803,7 +803,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 
 
 　  
-## 🖥️ Computer Software & Development
+## 🖥️ Software & Development
 
 
 
