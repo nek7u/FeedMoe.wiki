@@ -15,7 +15,7 @@ ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
 Creating a **`BBC World News`** feed skin  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/newskin01.png)  
 
-1. **Click** the ![Rainmeter](/w/images/rainmeter/Rainmeter_24.png) icon at the bottom-right of the **desktop**.  
+1. **Click** the ![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/Rainmeter_24.png) icon at the bottom-right of the **desktop**.  
 
 2. **Select** the **`FeedMoe`** of the `Skin` tab  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/newskin02.png)
@@ -83,9 +83,9 @@ COLOR_BACKGROUND_HEADER_LIGHT=9D0A0E
 8. **Save** the `Skin.ini` file and exit the editor  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/newskin07.png)  
 
-9. **Click** the ![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/Rainmeter_24.png) icon at the bottom-right of the **desktop**.
+9. **Click** the ![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/Rainmeter_24.png) icon at the bottom-right of the **desktop**.  
 
-10. **Click** the <kbd>Refresh all</kbd> button
+10. **Click** the <kbd>Refresh all</kbd> button  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/newskin08.png)  
 
 11. **Browse** the **`FeedMoe`** > **`News_BBC.co.uk`** select the **`Skin.ini`** and **click** the <kbd>Load</kbd> button.  
