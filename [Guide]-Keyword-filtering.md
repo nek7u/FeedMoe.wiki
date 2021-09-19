@@ -1,0 +1,111 @@
+You can hide the articles those you don't need.
+<details><summary>RSS feed example</summary>  
+
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <item>
+    <title>Entry 2</title>
+    <link>http://www.example.com/blog/post/2</link>
+  </item>
+  <item>
+    <title>Entry 1</title>
+    <link>http://www.example.com/blog/post/1</link>
+  </item>
+</channel>
+</rss>
+```  
+</details>
+
+<details><summary>Skin.ini</summary>
+
+```ini
+[Variables]
+@Include1=#@#Variables.inc
+@Include2=#@#lang\#LANG_FILE#
+@Include3=#@#FeedMoe.RSS2.inc
+
+FEED_URL=https://news.yahoo.com/rss
+ITEM_LINK_SUBSTITUTE=
+
+FEED_TITLE=
+ITEM_TITLE_SUBSTITUTE=
+COLOR_BACKGROUND_HEADER_DARK=
+COLOR_BACKGROUND_HEADER_LIGHT=
+```  
+</details>
+
+　  
+## About Keyword filtering
+* It is defined in the [Variables] section of a `Skin.ini` file.  
+```ini
+ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
+```  
+
+* The format is `"pattern":"replacement", "pattern":"replacement", ...`  
+
+* If Item_Title is empty("") by substituting, the Item will not be displayed.  
+
+* You can hide the articles those you don't need.  
+If the Item_Title contains KEYWORDs, the article will not be displayed.  
+```ini
+;; Having a word divider like a whitespace. (English language...)
+ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:KEYWORD1|KEYWORD2|KEYWORD3)\b.*":""
+
+;; Doesn't have a word divider. (Japanese language, Chinese language, Thai language)
+ITEM_TITLE_SUBSTITUTE="(?si)^.*?(?:KEYWORD1|KEYWORD2|KEYWORD3).*":""
+```  
+
+* You can see the articles what you are interested in.  
+The article will be displayed, only if the Item_Title contains KEYWORDs.  
+```ini
+;; Having a word divider like a whitespace. (English language...)
+ITEM_TITLE_SUBSTITUTE="(?si)(?(?!.*?\b(?:KEYWORD1|KEYWORD2|KEYWORD3)\b)^.+)":""
+
+;; Doesn't have a word divider. (Japanese language, Chinese language, Thai language)
+ITEM_TITLE_SUBSTITUTE="(?si)(?(?!.*?(?:KEYWORD1|KEYWORD2|KEYWORD3))^.+)":""
+```
+
+* Just copy the above examples and replace the `KEYWORD` to your word.  
+
+> :bulb: `Skin.ini` files are encoded as `UTF-16 LE BOM`  
+
+　  
+> ### References  
+
+* [Measure Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) - Rainmeter Docs  
+* [Regular expressions](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#regular-expressions)  
+
+　  
+## Examples
+　  
+
+> ### Shortening a word  <!--(Microsoft -> MS, Windows -> Win)-->  
+```ini
+ITEM_TITLE_SUBSTITUTE="Microsoft":"M.","Windows":"W."
+```  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/guide/kwflt01.png)  
+
+　  
+> ### Shortening a title  
+```ini
+ITEM_TITLE_SUBSTITUTE=".+?(KB\d{7}).+":"\1"
+```  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/guide/kwflt02.png)  
+
+　  
+> ### Excluding articles  
+Hide items if the title contains KEYWORDs  
+```ini
+ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:Beta|Dev)\b.*":""
+```  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/guide/kwflt03.png)  
+
+　  
+> ### Including articles  
+Show items if the title contains KEYWORDs  
+```ini
+ITEM_TITLE_SUBSTITUTE="(?si)(?(?!.*?\b(?:Stable)\b)^.+)":""
+```  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/guide/kwflt04.png)  
