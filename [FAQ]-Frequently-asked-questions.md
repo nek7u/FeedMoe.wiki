@@ -1,0 +1,181 @@
+[![Windows](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-windows10-11.png)](#) [![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-rainmeter43gt.png)](https://www.rainmeter.net/) [![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-unscalableskin.png)](#) [![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-rss.png)](https://en.wikipedia.org/wiki/RSS)  
+
+## :earth_asia: General
+
+**Q: What is the FeedMoe?**  
+**A:** FeedMoe is a [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for [RSS](https://en.wikipedia.org/wiki/RSS) feeds. It can load a [RSS](https://en.wikipedia.org/wiki/RSS) feeds and some [Atom](https://en.wikipedia.org/wiki/Atom_(Web_standard)) feeds.   
+
+**Q: Where can I download the lastest FeedMoe skin package?**  
+**A:** You can download from [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/FeedMoe?include_prereleases&label=Release&style=social)](https://github.com/nek7u/FeedMoe/wiki)  
+<!--
+**Q: Nothing happen with double-clicking the `FeedMoe_XXXX.rmskin`**  
+**A:** something  
+-->
+**Q: I have installed `FeedMoe_XXXX.rmskin` but nothing is showing up. How to load a FeedMoe skin?**  
+**A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki)  
+
+**Q: I have a question, feature request about the FeedMoe skin.**  
+**A:** You can post a question on the [Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=33918) or [GitHub Issues](https://github.com/nek7u/FeedMoe/issues). You will need to register the site.  
+
+　
+## :memo: Customizing, Modifying
+
+<details><summary>The FeedMoe skin file tree</summary>
+
+```cmd
+Rainmeter\Skins\FeedMoe
+│
+├─@ContextMenus
+│      Appearance.BulletSymbol.ini
+│      Appearance.CornersRadius.ini
+│      Appearance.ini
+│      Appearance.LineSpacing.ini
+│      Appearance.Transparency.ini
+│      Feed.ini
+│      Feed.UpdateInterval.ini
+│      Fonts.FontName.ini
+│      Fonts.FontSize.ini
+│      Fonts.FontWeight.ini
+│      Fonts.ini
+│      MaxItems.ini
+│      SkinWidth.ini
+│      
+├─@Resources
+│  │  About.txt
+│  │  camera.png
+│  │  FeedMoe.RSS1.inc
+│  │  FeedMoe.RSS2.inc
+│  │  FeedReader.dll.txt
+│  │  image.png
+│  │  refresh.png
+│  │  Script.RSS1.lua
+│  │  Script.RSS2.lua
+│  │  unfold_more.png
+│  │  Variables.inc
+│  │  XmlParser.dll.txt
+│  │  
+│  └─lang
+│          en-US.inc
+│          ja-JP.inc
+│          
+├─Info_Lifehacker\Skin.ini
+│      
+├─Info_NationalGeographic@YouTube\Skin.ini
+│      
+├─Info_reddit\Skin.ini
+│      
+├─News_Google.CN\Skin.ini
+│      
+├─News_Google.JP\Skin.ini
+│      
+├─News_Google.US\Skin.ini
+│      
+├─News_NHK.JP\Skin.ini
+│      
+├─News_Yahoo!JP\Skin.ini
+│      
+├─News_Yahoo!US\Skin.ini
+│      
+└─SNS_NASA@Twitter\Skin.ini
+```
+</details>
+
+**Q: How to change the font name, size, etc...**  
+**A:** Just **right-click** the skin, you will see the context menus for the skin **settings**.  
+
+**Q: How to make the skin background transparent?**  
+**A:** **Right-click** the skin, then **click** the **Appearance** > **Transparency** > **100%**. See also [wiki](https://github.com/nek7u/FeedMoe/wiki)  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq01.png)  
+
+**Q: How to create a skin for my RSS feed?**  
+**A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki)  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq02.png)  
+
+> :bulb: `Skin.ini`, `.inc` files are encoded as `UTF-16 LE BOM`  
+
+**Q: What is the minimum definition required to use the skin?**  
+**A:** Modify the `[Variables]` section of the `Skin.ini` then <kbd>Refresh</kbd> the skin.  
+```ini
+FEED_URL=https://www.example.com/rss
+ITEM_LINK_SUBSTITUTE=
+```  
+
+**Q: What is this code doing in the `Skin.ini`?**
+```ini
+ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
+```  
+**A:** It is verifying the link address.   
+```xml
+<!-- a part of xml file: RSS 2.0 feed -->
+  <item>
+    <title>Entry 2</title>
+    <link>https://www.example.com/blog/post/2</link>
+  </item>
+  <item>
+    <title>Entry 1</title>
+    <link>https://www.example.com/blog/post/1</link>
+  </item>
+``` 
+Each `<item>` (article) have a `<title>` and `<link>` fields in the RSS feed.  
+While loading, if the `<link>` does not match `https://something.example.com/`, then the `<item>` (article) will not be displayed. This is for security purposes.  
+```ini
+ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
+```  
+The value `example.com` is modifyed to `example\.com`, `.` needs to be escaped with `\` as a regular expression. See also [wiki](https://github.com/nek7u/FeedMoe/wiki)  
+
+**Q: How to manage a `Keyword filtering`?**  
+**A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki)    
+```ini
+ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
+```  
+
+**Q: How to use a font in my computer that doesn't be listed on the skin contextmenu?**  
+**A:** You can change the menu items of the font settings.  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq03.png)  
+1. Open the `FeedMoe\@Resources\lang\en-US.inc` (Your Language file) with text editor
+2. You can modify the `LC_FONT_NAME1` ~ `LC_FONT_NAME5` values.  
+> :bulb:  Specify a font `Family` name. See also [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
+
+　
+## :sweat_drops: Troubleshooting
+ 
+
+**Q: I can't move the skin position by mouse dragging.**  
+**A:** Right-click the skin and make sure that the `Lock the skin` is unchecked.  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq04.png)  
+
+**Q: It occasionally got an `error` with Twitter feeds skin.**  
+**A:** The FeedMoe read a Twitter feed via `nitter.net`, and I am grateful for nitter.net's service! If you feel uncomfortable with the `nitter.net`, you can try the `RSS-Bridge`. See [wiki](https://github.com/nek7u/FeedMoe/wiki)      
+<!--
+**Q: It seems that the skin can't read a `https://www.something.com/rss`, what should I do?**  
+**A:** something  
+-->
+
+　
+## :bulb: Features
+
+**Q: How do I know the number of articles in the feed?**  
+**A:** Make the `Tooltips` checked in the context menu, then you can see the number of articles.  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq05.png)  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq06.png)  
+
+**Q: Is it possible to combine several feeds on one list?**  
+**A:** It is not possible with the FeedMoe itself. You can try the [FeedMix](https://feedmix.novaclic.com/), [RSS Mix](http://www.rssmix.com/), use them at your own risk.  
+
+**Q: Does the FeedMoe supoort an [OPML](https://en.wikipedia.org/wiki/OPML) for importing and exporting RSS feed lists?**  
+**A:** No it dosn't.  There are no plans to support an OPML in the future.  
+<!--
+**Q: Will the FeedMoe skin become a scalable skin?**  
+**A:** maybe  
+-->
+
+<!--　
+> ### Pending
+
+
+**Q: What?**  
+**A:** something  
+
+**Q: What?**  
+**A:** something  
+-->
