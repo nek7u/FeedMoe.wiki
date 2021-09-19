@@ -3,7 +3,7 @@
 ## Download
 1. [**Rainmeter**](https://www.rainmeter.net/) - Desktop customization tool for Microsoft Windows.  
 
-2. [**FeedMoe**](https://github.com/nek7u/FeedMoe/wiki) - Rainmeter skin for RSS feeds.  
+2. [**FeedMoe**](https://github.com/nek7u/FeedMoe/wiki#download) - Rainmeter skin for RSS feeds.  
 
 ## Install a FeedMoe skin
 1. If you don't have [Rainmeter](https://www.rainmeter.net/) installed, install the [Rainmeter](https://www.rainmeter.net/) application first.  
