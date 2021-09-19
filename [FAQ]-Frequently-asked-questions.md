@@ -6,13 +6,13 @@
 **A:** FeedMoe is a [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for [RSS](https://en.wikipedia.org/wiki/RSS) feeds. It can load a [RSS](https://en.wikipedia.org/wiki/RSS) feeds and some [Atom](https://en.wikipedia.org/wiki/Atom_(Web_standard)) feeds.   
 
 **Q: Where can I download the lastest FeedMoe skin package?**  
-**A:** You can download from [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/FeedMoe?include_prereleases&label=Release&style=social)](https://github.com/nek7u/FeedMoe/wiki)  
+**A:** You can download from [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/FeedMoe?include_prereleases&label=Release&style=social)](https://github.com/nek7u/FeedMoe/wiki#download)  
 <!--
 **Q: Nothing happen with double-clicking the `FeedMoe_XXXX.rmskin`**  
 **A:** something  
 -->
 **Q: I have installed `FeedMoe_XXXX.rmskin` but nothing is showing up. How to load a FeedMoe skin?**  
-**A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki)  
+**A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki/[HowTo]-Install-and-Loading-a-skin#loading-a-feedmoe-skin)  
 
 **Q: I have a question, feature request about the FeedMoe skin.**  
 **A:** You can post a question on the [Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=33918) or [GitHub Issues](https://github.com/nek7u/FeedMoe/issues). You will need to register the site.  
@@ -81,14 +81,14 @@ Rainmeter\Skins\FeedMoe
 </details>
 
 **Q: How to change the font name, size, etc...**  
-**A:** Just **right-click** the skin, you will see the context menus for the skin **settings**.  
+**A:** Just **right-click** the skin, you will see the context menus for the skin **settings**. See also [wiki](https://github.com/nek7u/FeedMoe/wiki/[HowTo]-Usage-of-a-skin)  
 
 **Q: How to make the skin background transparent?**  
-**A:** **Right-click** the skin, then **click** the **Appearance** > **Transparency** > **100%**. See also [wiki](https://github.com/nek7u/FeedMoe/wiki)  
+**A:** **Right-click** the skin, then **click** the **Appearance** > **Transparency** > **100%**.  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq01.png)  
 
 **Q: How to create a skin for my RSS feed?**  
-**A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki)  
+**A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki/[HowTo]-Creating-a-skin-for-your-feed)  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq02.png)  
 
 > :bulb: `Skin.ini`, `.inc` files are encoded as `UTF-16 LE BOM`  
@@ -121,10 +121,10 @@ While loading, if the `<link>` does not match `https://something.example.com/`, 
 ```ini
 ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
 ```  
-The value `example.com` is modifyed to `example\.com`, `.` needs to be escaped with `\` as a regular expression. See also [wiki](https://github.com/nek7u/FeedMoe/wiki)  
+The value `example.com` is modifyed to `example\.com`, `.` needs to be escaped with `\` as a regular expression.  
 
 **Q: How to manage a `Keyword filtering`?**  
-**A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki)    
+**A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki/[Guide]-Keyword-filtering)    
 ```ini
 ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 ```  
@@ -145,7 +145,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq04.png)  
 
 **Q: It occasionally got an `error` with Twitter feeds skin.**  
-**A:** The FeedMoe read a Twitter feed via `nitter.net`, and I am grateful for nitter.net's service! If you feel uncomfortable with the `nitter.net`, you can try the `RSS-Bridge`. See [wiki](https://github.com/nek7u/FeedMoe/wiki)      
+**A:** The FeedMoe read a Twitter feed via `nitter.net`, and I am grateful for nitter.net's service! If you feel uncomfortable with the `nitter.net`, you can try the `RSS-Bridge` service. See [wiki](https://github.com/nek7u/FeedMoe/wiki/[Resources]-Skin.ini-examples#-social--community)      
 <!--
 **Q: It seems that the skin can't read a `https://www.something.com/rss`, what should I do?**  
 **A:** something  
