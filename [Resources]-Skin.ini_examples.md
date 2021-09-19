@@ -491,7 +491,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 
 
 　  
-## :atom: Technology
+## 💡 Technology
 
 
   
