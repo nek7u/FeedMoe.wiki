@@ -2,7 +2,7 @@
 [![Windows](https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/Badge-Windows10-11.png)](#) [![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/Badge-Rainmeter43GT.png)](https://www.rainmeter.net/) [![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/Badge-UnscalableSkin.png)](#) [![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/Badge-RSS.png)](https://en.wikipedia.org/wiki/RSS)  
 
 
-## FeedMoe
+# FeedMoe
 A [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for [RSS](https://en.wikipedia.org/wiki/RSS) feeds. Windows desktop. 
 [Rainmeter](http://www.rainmeter.net/) is a desktop customization tool for Windows.  
 https://forum.rainmeter.net/viewtopic.php?t=33918
