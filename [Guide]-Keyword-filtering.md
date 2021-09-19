@@ -72,7 +72,7 @@ ITEM_TITLE_SUBSTITUTE="(?si)(?(?!.*?(?:KEYWORD1|KEYWORD2|KEYWORD3))^.+)":""
 > :bulb: `Skin.ini` files are encoded as `UTF-16 LE BOM`  
 
 　  
-> ### References  
+> References  
 
 * [Measure Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) - Rainmeter Docs  
 * [Regular expressions](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#regular-expressions)  
