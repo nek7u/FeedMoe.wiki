@@ -160,7 +160,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq06.png)  
 
 **Q: Is it possible to combine several feeds on one list?**  
-**A:** It is not possible with the FeedMoe itself. You can try the [FeedMix](https://feedmix.novaclic.com/), [RSS Mix](http://www.rssmix.com/), use them at your own risk.  
+**A:** It is not possible with the FeedMoe itself. You can try the [FeedMix](https://feedmix.novaclic.com/), [RSS Mix](http://www.rssmix.com/) at your own risk.  
 
 **Q: Does the FeedMoe supoort an [OPML](https://en.wikipedia.org/wiki/OPML) for importing and exporting RSS feed lists?**  
 **A:** No it dosn't.  There are no plans to support an OPML in the future.  
