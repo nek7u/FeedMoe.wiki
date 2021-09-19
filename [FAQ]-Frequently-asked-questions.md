@@ -118,11 +118,11 @@ ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
 ``` 
 Each `<item>` (article) have a `<title>` and `<link>` fields in the RSS feed.  
 While loading, if the `<link>` does not match `https://something.example.com/`, then the `<item>` (article) will not be displayed. This is for security purposes.  
+> :bulb: If the `title` or `link` value is blank by substituting, FeedMoe skin does not load the `item`.  
 ```ini
 ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
 ```  
 The value `example.com` is modifyed to `example\.com`, `.` needs to be escaped with `\` as a regular expression.  
-> :bulb: If the `title` or `link` value is blank by substituting, FeedMoe skin does not load the `item`.  
 
 **Q: How to manage a `Keyword filtering`?**  
 **A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki/[Guide]-Keyword-filtering)    
