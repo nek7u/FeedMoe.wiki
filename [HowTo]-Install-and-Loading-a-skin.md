@@ -1,9 +1,9 @@
 [![Windows](https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/Badge-Windows10-11.png)](#) [![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/Badge-Rainmeter43GT.png)](https://www.rainmeter.net/) [![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/Badge-UnscalableSkin.png)](#) [![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/Badge-RSS.png)](https://en.wikipedia.org/wiki/RSS)  
 
 ## Download
-1. [**Rainmeter**](https://www.rainmeter.net/) - Desktop customization tool for Microsoft Windows. [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/rainmeter/rainmeter?include_prereleases&label=Release&style=social)](https://www.rainmeter.net/)   
+1. [**Rainmeter**](https://www.rainmeter.net/) - Desktop customization tool for Microsoft Windows. [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/rainmeter/rainmeter?include_prereleases&label=Rainmeter&style=social)](https://www.rainmeter.net/)   
 
-2. [**FeedMoe**](https://github.com/nek7u/FeedMoe/wiki#download) - Rainmeter skin for RSS feeds. [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/FeedMoe?include_prereleases&label=Release&style=social)](https://github.com/nek7u/FeedMoe/wiki#download)   
+2. [**FeedMoe**](https://github.com/nek7u/FeedMoe/wiki#download) - Rainmeter skin for RSS feeds. [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/FeedMoe?include_prereleases&label=FeedMoe&style=social)](https://github.com/nek7u/FeedMoe/wiki#download)   
 
 ## Install a FeedMoe skin
 1. If you don't have [Rainmeter](https://www.rainmeter.net/) installed, install the [Rainmeter](https://www.rainmeter.net/) application first.  
