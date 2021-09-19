@@ -6,7 +6,7 @@
 **A:** FeedMoe is a [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for [RSS](https://en.wikipedia.org/wiki/RSS) feeds. It can load a [RSS](https://en.wikipedia.org/wiki/RSS) feeds and some [Atom](https://en.wikipedia.org/wiki/Atom_(Web_standard)) feeds.   
 
 **Q: Where can I download the lastest FeedMoe skin package?**  
-**A:** You can download from [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/FeedMoe?include_prereleases&label=Release&style=social)](https://github.com/nek7u/FeedMoe/wiki#download)  
+**A:** You can download from [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/FeedMoe?include_prereleases&label=FeedMoe&style=social)](https://github.com/nek7u/FeedMoe/wiki#download)  
 <!--
 **Q: Nothing happen with double-clicking the `FeedMoe_XXXX.rmskin`**  
 **A:** something  
