@@ -11,7 +11,6 @@ ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
 3. Execute <kbd>Refresh all</kbd> in the Rainmeter then <kbd>Load</kbd> the `FeedMoe\MyFeed\Skin.ini`  
 </details>
 
-## Example
 Creating a **`BBC World News`** feed skin  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/newskin01.png)  
 
