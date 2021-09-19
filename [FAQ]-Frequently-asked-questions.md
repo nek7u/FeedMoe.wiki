@@ -91,7 +91,7 @@ Rainmeter\Skins\FeedMoe
 **A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki)  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq02.png)  
 
-> 💡 `Skin.ini`, `.inc` files are encoded as `UTF-16 LE BOM`  
+> :bulb: `Skin.ini`, `.inc` files are encoded as `UTF-16 LE BOM`  
 
 **Q: What is the minimum definition required to use the skin?**  
 **A:** Modify the `[Variables]` section of the `Skin.ini` then <kbd>Refresh</kbd> the skin.  
