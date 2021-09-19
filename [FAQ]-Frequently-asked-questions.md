@@ -159,7 +159,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq05.png)  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq06.png)  
 > :bulb: Alternative way  
-**Right-click** the ![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/Rainmeter_24.png) icon at the bottom-right of the **desktop** > **About**  
+**Right-click** the ![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/Rainmeter_24.png) icon at the bottom-right of the **desktop** > `About`  
 Click the `Skin` tab > select the `FeedMoe\something`, in the right panel you can find the `msItemCount` value(String).  
 
 **Q: Is it possible to combine several feeds on one list?**  
