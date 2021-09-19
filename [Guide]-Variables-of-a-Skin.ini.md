@@ -46,3 +46,20 @@ COLOR_BACKGROUND_HEADER_LIGHT=3E007E
 
 > [Measure Substitute](https://docs.rainmeter.net/manual/measures/general-options/substitute/) - Rainmeter Docs  
 > [Regular expressions](https://github.com/nek7u/Notes-for-Rainmeter-Skins/wiki#regular-expressions)  
+
+　  
+> :bulb: Minimum definication of a `Skin.ini` for feeds.
+```ini
+[Variables]
+@Include1=#@#Variables.inc
+@Include2=#@#lang\#LANG_FILE#
+@Include3=#@#FeedMoe.RSS2.inc
+
+FEED_URL=https://news.yahoo.com/rss
+ITEM_LINK_SUBSTITUTE=
+
+FEED_TITLE=
+ITEM_TITLE_SUBSTITUTE=
+COLOR_BACKGROUND_HEADER_DARK=
+COLOR_BACKGROUND_HEADER_LIGHT=
+```
