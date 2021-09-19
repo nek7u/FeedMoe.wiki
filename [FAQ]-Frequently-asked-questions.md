@@ -129,7 +129,7 @@ The value `example.com` is modifyed to `example\.com`, `.` needs to be escaped w
 ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 ```  
 
-**Q: How to use a font in my computer that doesn't be listed on the skin contextmenu?**  
+**Q: How to use a font in my computer that doesn't be listed on the skin context menu?**  
 **A:** You can change the menu items of the font settings.  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq03.png)  
 1. Open the `FeedMoe\@Resources\lang\en-US.inc` (Your Language file) with text editor
