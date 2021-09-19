@@ -1,6 +1,6 @@
 [![Windows](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-windows10-11.png)](#) [![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-rainmeter43gt.png)](https://www.rainmeter.net/) [![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-unscalableskin.png)](#) [![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-rss.png)](https://en.wikipedia.org/wiki/RSS)  
 
-## :earth_asia: General
+## 🌏 General
 
 **Q: What is the FeedMoe?**  
 **A:** FeedMoe is a [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for [RSS](https://en.wikipedia.org/wiki/RSS) feeds. It can load a [RSS](https://en.wikipedia.org/wiki/RSS) feeds and some [Atom](https://en.wikipedia.org/wiki/Atom_(Web_standard)) feeds.   
@@ -18,7 +18,7 @@
 **A:** You can post a question on the [Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=33918) or [GitHub Issues](https://github.com/nek7u/FeedMoe/issues). You will need to register the site.  
 
 　
-## :memo: Customizing, Modifying
+## 📝 Customizing, Modifying
 
 <details><summary>The FeedMoe skin file tree</summary>
 
@@ -91,7 +91,7 @@ Rainmeter\Skins\FeedMoe
 **A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki)  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq02.png)  
 
-> :bulb: `Skin.ini`, `.inc` files are encoded as `UTF-16 LE BOM`  
+> 💡 `Skin.ini`, `.inc` files are encoded as `UTF-16 LE BOM`  
 
 **Q: What is the minimum definition required to use the skin?**  
 **A:** Modify the `[Variables]` section of the `Skin.ini` then <kbd>Refresh</kbd> the skin.  
