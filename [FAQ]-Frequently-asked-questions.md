@@ -137,7 +137,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 > :bulb:  Specify a font `Family` name. See also [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 
 　
-## :sweat_drops: Troubleshooting
+## 💦 Troubleshooting
  
 
 **Q: I can't move the skin position by mouse dragging.**  
