@@ -46,7 +46,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 * If Item_Title is empty("") by substituting, the Item will not be displayed.  
 
 * You can hide the topics those you don't need.  
-If the Item_Title contains KEYWORDs, the article will not be displayed.  
+If the Item_Title contains KEYWORDs, the topic will not be displayed.  
 ```ini
 ;; Having a word divider like a whitespace. (English language...)
 ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:KEYWORD1|KEYWORD2|KEYWORD3)\b.*":""
@@ -56,7 +56,7 @@ ITEM_TITLE_SUBSTITUTE="(?si)^.*?(?:KEYWORD1|KEYWORD2|KEYWORD3).*":""
 ```  
 
 * You can see the topics what you are interested in.  
-The article will be displayed, only if the Item_Title contains KEYWORDs.  
+The topic will be displayed, only if the Item_Title contains KEYWORDs.  
 ```ini
 ;; Having a word divider like a whitespace. (English language...)
 ITEM_TITLE_SUBSTITUTE="(?si)(?(?!.*?\b(?:KEYWORD1|KEYWORD2|KEYWORD3)\b)^.+)":""
