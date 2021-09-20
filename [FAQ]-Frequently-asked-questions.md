@@ -116,8 +116,8 @@ ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
     <link>https://www.example.com/blog/post/1</link>
   </item>
 ``` 
-Each `<item>` (article) have a `<title>` and `<link>` fields in the RSS feed.  
-While loading, if the `<link>` does not match `https://something.example.com/`, then the `<item>` (article) will not be displayed. This is for security purposes.  
+Each `<item>` (topic) have a `<title>` and `<link>` fields in the RSS feed.  
+While loading, if the `<link>` does not match `https://something.example.com/`, then the `<item>` (topic) will not be displayed. This is for security purposes.  
 > :bulb: If the `title` or `link` value is empty by substituting, the FeedMoe skin does not load the `item`.  
 ```ini
 ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
