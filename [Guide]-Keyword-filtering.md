@@ -93,7 +93,7 @@ ITEM_TITLE_SUBSTITUTE=".+?(KB\d{7}).+":"\1"
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/guide/kwflt02.png)  
 
 　  
-> ### Excluding articles  
+> ### Excluding topics  
 Hide items if the title contains KEYWORDs  
 ```ini
 ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:Beta|Dev)\b.*":""
@@ -101,7 +101,7 @@ ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:Beta|Dev)\b.*":""
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/guide/kwflt03.png)  
 
 　  
-> ### Including articles  
+> ### Including topics  
 Show items if the title contains KEYWORDs  
 ```ini
 ITEM_TITLE_SUBSTITUTE="(?si)(?(?!.*?\b(?:Stable)\b)^.+)":""
