@@ -15,7 +15,7 @@ https://forum.rainmeter.net/viewtopic.php?t=33918
 </details>
 
 ### Features  
-- Simple skin for RSS 2.0, RSS 1.0/RDF and Atom feeds. A Rainmeter skin.
+- Simple skin for RSS 2.0, RSS 1.0/RDF and Atom feeds.
 - Keyword filtering, URL filtering.
 ### Download  
 - [FeedMoe_20210322.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-03-22/FeedMoe_20210322.rmskin) (105 KB, github.com)  
