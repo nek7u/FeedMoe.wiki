@@ -472,7 +472,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ;; # ニコニコ動画 | https://www.nicovideo.jp/
 ;;
 ;FEED_URL=https://www.nicovideo.jp/tag/ゲーム音楽?sort=v&rss=2.0
-;FEED_URL=https://www.nicovideo.jp/tag/ゲーム OR 実況プレイ動画?sort=f&rss=2.0
+;FEED_URL=https://www.nicovideo.jp/tag/ゲーム%20OR%20実況プレイ動画?sort=f&rss=2.0
 
 FEED_URL=https://www.nicovideo.jp/tag/ゲーム音楽?sort=v&rss=2.0
 ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?nicovideo\.jp/).+)":""
