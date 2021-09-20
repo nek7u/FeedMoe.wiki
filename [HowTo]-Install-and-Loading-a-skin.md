@@ -16,7 +16,7 @@
 ## Loading a FeedMoe skin
 1. **Click** the ![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/Rainmeter_24.png) icon at the bottom-right of the **desktop**.  
 
-2. [Manage Rainmeter] window > [Skins] tab, you can see the **`FeedMoe`** folder.  
+2. [Manage Rainmeter] window > [Skins] tab, you will see the **`FeedMoe`** folder.  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/loading01.png)  
 
 3. **Browse** the **`FeedMoe`** > `News_Google.US`, **select** the **`Skin.ini`** and **click** the <kbd>Load</kbd> button.  
