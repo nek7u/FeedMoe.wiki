@@ -4,6 +4,6 @@
 * [Skin.ini examples](https://github.com/nek7u/FeedMoe/wiki/[Resources]-Skin.ini-examples)  
 * [Frequently asked questions](https://github.com/nek7u/FeedMoe/wiki/[FAQ]-Frequently-asked-questions)  
 
-> 🌱 [FeedMoe page](https://forum.rainmeter.net/viewtopic.php?t=33918) - Rainmeter Forum  
+> 🌱 [FeedMoe](https://forum.rainmeter.net/viewtopic.php?t=33918) - Rainmeter Forum  
 
 ### [![](https://github.com/nek7u/FeedMoe/blob/master/w/images/misc/arrow_up.svg) PAGE TOP](#)  
