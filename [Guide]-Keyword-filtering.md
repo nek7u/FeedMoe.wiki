@@ -50,7 +50,8 @@ If the Item_Title contains KEYWORDs, the topic will not be displayed.
 ```ini
 ;; Having a word divider like a whitespace. (English language...)
 ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:KEYWORD1|KEYWORD2|KEYWORD3)\b.*":""
-
+```  
+```ini
 ;; Doesn't have a word divider. (Japanese language, Chinese language, Thai language)
 ITEM_TITLE_SUBSTITUTE="(?si)^.*?(?:KEYWORD1|KEYWORD2|KEYWORD3).*":""
 ```  
@@ -60,7 +61,8 @@ The topic will be displayed, only if the Item_Title contains KEYWORDs.
 ```ini
 ;; Having a word divider like a whitespace. (English language...)
 ITEM_TITLE_SUBSTITUTE="(?si)(?(?!.*?\b(?:KEYWORD1|KEYWORD2|KEYWORD3)\b)^.+)":""
-
+```  
+```ini
 ;; Doesn't have a word divider. (Japanese language, Chinese language, Thai language)
 ITEM_TITLE_SUBSTITUTE="(?si)(?(?!.*?(?:KEYWORD1|KEYWORD2|KEYWORD3))^.+)":""
 ```
