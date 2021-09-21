@@ -16,7 +16,7 @@ A [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manua
 - Simple skin for RSS 2.0, RSS 1.0/RDF and Atom feeds.
 - Keyword filtering, URL filtering.
 ### Download  
-- [FeedMoe_20210921.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-09-21/FeedMoe_20210921.rmskin) (105 KB, github.com)  
+- [FeedMoe_20210921.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-09-21/FeedMoe_20210921.rmskin) (105 KB, GitHub.com)  
 SHA256 `35748b636599a90230b861ef0a562a20748f94754847fcd3d8ae3e435484e1fb`
 ### Changelog
 * 2021-09-21 (YYYY-MM-DD)
