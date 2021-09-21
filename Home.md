@@ -29,7 +29,7 @@ SHA256 `35748b636599a90230b861ef0a562a20748f94754847fcd3d8ae3e435484e1fb`
 ### Install & Loading a skin  
 1. If you don't have [Rainmeter](http://www.rainmeter.net/) installed, download and install the [Rainmeter](http://www.rainmeter.net/) application first.
 2. Double-click the downloaded FeedkMoe_xxxx.rmskin and [Install].
-3. Click the Rainmeter icon at the bottom-right of desktop.
+3. Click the Rainmeter icon at the bottom-right of the desktop.
 4. [Manage Rainmeter] window > [Skins] tab
 5. Select the **FeedMoe\News_Google.US\Skin.ini** and click [Load]
 ### Usage
