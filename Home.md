@@ -16,16 +16,16 @@ A [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manua
 - Simple skin for RSS 2.0, RSS 1.0/RDF and Atom feeds.
 - Keyword filtering, URL filtering.
 ### Download  
-- [FeedMoe_20210322.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-03-22/FeedMoe_20210322.rmskin) (105 KB, github.com)  
-SHA256 `f17c4cc44328ff456659fd6dce6ae24a49555fdeb5cc6daf1185b382bebf545d`
-### Changelog `(YYYY-MM-DD)`  
-* 2021-03-22  
+- [FeedMoe_20210921.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-09-21/FeedMoe_20210921.rmskin) (105 KB, github.com)  
+SHA256 `35748b636599a90230b861ef0a562a20748f94754847fcd3d8ae3e435484e1fb`
+### Changelog
+* 2021-09-21 (YYYY-MM-DD)
+  * Changed Twitter feed server to nitter.net.  
+  * Creative Commons BY-NC-SA 4.0 license was adopted.  
+  * Added "Open skin folder" to the context menu.  
+* 2021-03-22 (YYYY-MM-DD)  
   * Updated code to improve the performance.  
   * Changed Twitter feed server nitter.net to alternative server. 
-* 2021-03-11
-  * Added context menu > Appearance > Bullet symbol
-  * Changed Twitter feed server nitter.net to alternative.
-  * Fixed some small bugs.
 ### Install & Loading a skin  
 1. If you don't have [Rainmeter](http://www.rainmeter.net/) installed, download (beta release is recommended) and install the [Rainmeter](http://www.rainmeter.net/) application first.
 2. Double-click the downloaded FeedkMoe_xxxx.rmskin and [Install].
