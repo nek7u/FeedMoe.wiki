@@ -31,7 +31,8 @@ SHA256 `35748b636599a90230b861ef0a562a20748f94754847fcd3d8ae3e435484e1fb`
 2. Double-click the downloaded FeedkMoe_xxxx.rmskin and [Install].
 3. Click the Rainmeter icon at the bottom-right of the desktop.
 4. [Manage Rainmeter] window > [Skins] tab
-5. Select the **FeedMoe\News_Google.US\Skin.ini** and click [Load]
+5. Select the **FeedMoe\News_Google.US\Skin.ini** and click [Load]  
+> See also [Install & Loading a skin](https://github.com/nek7u/FeedMoe/wiki/%5BHowTo%5D-Install-and-Loading-a-skin)  
 ### Usage
 - Right-click to access the option settings.
 - Mouse wheel over the header to change the skin width.
@@ -39,6 +40,7 @@ SHA256 `35748b636599a90230b861ef0a562a20748f94754847fcd3d8ae3e435484e1fb`
 - **Making a skin background transparent**  
   right-click the skin > Appearance > Transparency > 100%
 - [How to create a skin for your feed.](https://github.com/nek7u/FeedMoe/wiki/%5BHowTo%5D-Creating-a-skin-for-your-feed)  
+> See also [Usege of a skin](https://github.com/nek7u/FeedMoe/wiki/%5BHowTo%5D-Usage-of-a-skin)  
 ### Credits  
 - Plugin FeedReader.dll version 2.3.0 by [Martin R. Green](https://www.deviantart.com/limeycanuck)
 - Plugin [XmlParser.dll](https://github.com/e2e8/rainmeter-xmlparser) version 1.0.0 by [e2e8](https://github.com/e2e8)
