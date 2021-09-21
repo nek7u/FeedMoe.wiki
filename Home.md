@@ -38,7 +38,7 @@ SHA256 `35748b636599a90230b861ef0a562a20748f94754847fcd3d8ae3e435484e1fb`
 > See also [Install & Loading a skin](https://github.com/nek7u/FeedMoe/wiki/%5BHowTo%5D-Install-and-Loading-a-skin)  
 
 ### Usage
-- Right-click to access the option settings.
+- Right-click the skin for the option settings.
 - Mouse wheel over the header to change the skin width.
 - Middle-click to show/hide the header/body.
 - **Making a skin background transparent**  
