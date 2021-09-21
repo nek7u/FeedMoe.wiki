@@ -25,7 +25,7 @@ SHA256 `35748b636599a90230b861ef0a562a20748f94754847fcd3d8ae3e435484e1fb`
   * Changed Twitter feed server to nitter.net.  
   * Creative Commons BY-NC-SA 4.0 license was adopted.  
   * Added "Open skin folder" to the context menu.  
-* 2021-03-22 (YYYY-MM-DD)  
+* 2021-03-22
   * Updated code to improve the performance.  
   * Changed Twitter feed server nitter.net to alternative server. 
 
