@@ -137,6 +137,20 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 2. You can modify the `LC_FONT_NAME1` ~ `LC_FONT_NAME5` values.  
 > :bulb: Specify a font `Family` name. See also [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 
+**Q: In the font settings, `Cascadia Mono` font is selected, but `Segoe UI` font is being applied.**  
+**A:** `Cascadia Mono` font is avairable in Microsoft Windows 11 by default. You can also download the fonts and install them on Windows 10.
+> Cascadia Code, Cascadia Mono | [Document](https://docs.microsoft.com/en-us/windows/terminal/cascadia-code), [Download](https://github.com/microsoft/cascadia-code/releases)  
+
+> :bulb: It seems that `Cascadia Code` and `Cascadia Mono` font file is not placed to `C:\Windows\Fonts` on Windows 11  
+> <details><summary>Cascadia.ttf, CascadiaMono.ttf</summary>
+>
+> ```cmd
+> C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe\Cascadia.ttf
+> C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe\CascadiaMono.ttf
+> ```
+> Windows Insider Preview Builds: `Windows 11 Pro Version 21H2 (OS Build 22000.160)`
+> </details>
+
 　
 ## 💦 Troubleshooting
  
