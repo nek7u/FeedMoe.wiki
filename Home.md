@@ -4,7 +4,7 @@
 
 # FeedMoe
 A [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for [RSS](https://en.wikipedia.org/wiki/RSS) feeds.  
-[Rainmeter](http://www.rainmeter.net/) is a desktop customization tool for Windows.  
+[Rainmeter](http://www.rainmeter.net/) is a desktop customization tool for Microsoft Windows.  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/m/FeedMoe_preview.png)  
 
 <details><summary>Animated preview</summary>
