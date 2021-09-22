@@ -31,7 +31,8 @@ General, Politics, Business, Health, Science, Sports, Tech, Entertainment, Gamin
 -->
 
 
-`Rainmeter\Skins\FeedMoe\{something}\Skin.ini`  
+> `Rainmeter\Skins\FeedMoe\{something}\Skin.ini`  
+
 　  
 
 ## 📰 News
