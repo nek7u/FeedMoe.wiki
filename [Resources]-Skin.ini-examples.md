@@ -4,7 +4,7 @@ XML Viewer | https://codebeautify.org/xmlviewer
 Testing Regular Expression | https://regex101.com/
 Markdown editor | https://stackedit.io/
 HTML Character entity cheat sheet | https://oinam.github.io/entities/
-SVG Icons | https://simpleicons.org/
+SVG Icons | https://simpleicons.org/?q=Toyota
 regex101 | https://regex101.com/
 
 -->
@@ -15,8 +15,8 @@ General, Politics, Business, Health, Science, Sports, Tech, Entertainment, Gamin
 -->
 <!-- ICON
 
-## <img src="/m/wiki/rainmeter.svg" width="24" height="24" /> Rainmeter
-### <img src="/m/wiki/rainmeter.svg" width="20" height="20" /> Rainmeter
+## <img src="https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/rainmeter.svg" width="24" height="24" /> Rainmeter
+### <img src="https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/rainmeter.svg" width="20" height="20" /> Rainmeter
 
 -->
 <!-- TEMPLATE
@@ -674,6 +674,36 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```
 </details>
   
+<details><summary>Steam</summary>
+
+```ini
+[Variables]
+@Include1=#@#Variables.inc
+@Include2=#@#lang\#LANG_FILE#
+@Include3=#@#FeedMoe.RSS2.inc
+
+;;
+;; # Steam | https://store.steampowered.com/
+;;
+;FEED_URL=https://steamcommunity.com/games/{AppID}/rss/
+;FEED_URL=https://store.steampowered.com/feeds/newreleases.xml
+;FEED_URL=https://store.steampowered.com/feeds/
+
+FEED_URL=https://steamcommunity.com/games/1172470/rss/
+ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?(?:steampowered|steamcommunity)\.com/).+)":""
+
+FEED_TITLE=
+ITEM_TITLE_SUBSTITUTE=
+COLOR_BACKGROUND_HEADER_DARK=000000
+COLOR_BACKGROUND_HEADER_LIGHT=000000
+
+ITEM_IMAGE_NODE_ATTRIBUTE=
+ITEM_IMAGE_NODE_NAMESPACE=
+ITEM_IMAGE_NODE_PATH=description
+ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(https?:\/\/[^"]+\.(?:jpe?g|png|gif))".+':"\1",'(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
+```
+</details>
+  
 <details><summary>GameSpot</summary>
 
 ```ini
@@ -1034,7 +1064,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 </details>
 
 　
-### ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/Rainmeter_24.png) Rainmeter
+### ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/rainmeter_24.png) Rainmeter
 
 
 <details><summary>Rainmeter@reddit</summary>
