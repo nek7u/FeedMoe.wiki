@@ -175,7 +175,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 ## 💡 Features
 
 **Q: How do I know the number of topics in the feed?**  
-**A:** Make the `Tooltips` checked in the context menu, then you can see the number of articles.  
+**A:** Make the `Tooltips` is checked in the context menu, then you can see the number of articles.  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq05.png)  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq06.png)  
 > :bulb: Alternative way  
