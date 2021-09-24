@@ -36,9 +36,9 @@ COLOR_BACKGROUND_HEADER_LIGHT=3E007E
 |Variable Name|Value Type　　　　　　|Description　　　　　　　　　　　　　　|Examples　　　　　　|
 |:-|:-|:-|:-|
 |`FEED_URL`|string, <br />**required value**|RSS 2.0/Atom or RSS 1.0 Feed URL|`FEED_URL=https://news.yahoo.com/rss`|
-|`ITEM_LINK_SUBSTITUTE`|string, <br />**blank allowed**|`"pattern":"replacement"`, this value is for security purposes. In this example, it verify the each URL of topics and if it does not match, the topic will not be displayed. |`ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?yahoo\.com/).+)":""`|
+|`ITEM_LINK_SUBSTITUTE`|string, <br />**blank allowed**|`"pattern":"replacement"`, this value is for security purposes. In this example, it verify the \<link\> address of each \<item\> and if it does not match, the \<item\> will not be displayed. |`ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?yahoo\.com/).+)":""`|
 |`FEED_TITLE`|string, <br />**blank allowed**|You can define your own title to the skin header.|`FEED_TITLE=Yahoo! News`|
-|`ITEM_TITLE_SUBSTITUTE`|string, <br />**blank allowed**|`"pattern":"replacement"`, this value is for keyword filtering or shortening a word. You can hide the topics those you don't need.|`ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:alpha\|beta)\b.*":""`|
+|`ITEM_TITLE_SUBSTITUTE`|string, <br />**blank allowed**|`"pattern":"replacement"`, this value is for [keyword filtering](https://github.com/nek7u/FeedMoe/wiki/%5BGuide%5D-Keyword-filtering) or shortening a word. You can hide the topics those you don't need.|`ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:alpha\|beta)\b.*":""`|
 |`COLOR_BACKGROUND_HEADER_DARK`|hexadecimal numbers, <br />**blank allowed**|`[Red:00-FF][Green:00-FF][Blue:00-FF]`, Color for Dark mode theme. **Decimal numbers (255, 153, 0) are not allowed.**|`COLOR_BACKGROUND_HEADER_DARK=FF9900`|
 |`COLOR_BACKGROUND_HEADER_LIGHT`|hexadecimal numbers, <br />**blank allowed**|`[Red:00-FF][Green:00-FF][Blue:00-FF]`, Color for Light mode theme. **Decimal numbers (255, 153, 0) are not allowed.**|`COLOR_BACKGROUND_HEADER_LIGHT=FF9900`|
 
