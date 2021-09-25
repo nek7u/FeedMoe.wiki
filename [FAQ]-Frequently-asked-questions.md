@@ -3,7 +3,7 @@
 ## 🌏 General
 
 **Q: What is the FeedMoe?**  
-**A:** FeedMoe is a [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for [RSS](https://en.wikipedia.org/wiki/RSS) feeds. It loads a [RSS](https://en.wikipedia.org/wiki/RSS) feed or an [Atom](https://en.wikipedia.org/wiki/Atom_(Web_standard)) feed. You can read the articles in your web browser by clicking on the topic title.  
+**A:** FeedMoe is a [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for [RSS](https://en.wikipedia.org/wiki/RSS) feeds. It loads a [RSS](https://en.wikipedia.org/wiki/RSS) feed or an [Atom](https://en.wikipedia.org/wiki/Atom_(Web_standard)) feed. You can read the articles in your web browser by clicking the topic title.  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq02.png)  
 
 **Q: Where can I download the latest FeedMoe skin package?**  
