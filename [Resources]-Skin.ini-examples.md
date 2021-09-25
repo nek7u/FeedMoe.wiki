@@ -29,10 +29,6 @@ General, Politics, Business, Health, Science, Sports, Tech, Entertainment, Gamin
 </details>
 
 -->
-
-
-> 📝 `Rainmeter\Skins\FeedMoe\{something}\Skin.ini`  
-
 * [📰 News](#-news)
 * [🐧 Social & Community](#-social--community)
 * [🎦 Video Sharing & Streaming](#-video-sharing--streaming)
@@ -41,8 +37,9 @@ General, Politics, Business, Health, Science, Sports, Tech, Entertainment, Gamin
 * [⚽ Sports](#-sports)
 * [🖥️ Software & Development](#%EF%B8%8F-software--development)　  
 
-　  
+> 📝 `Rainmeter\Skins\FeedMoe\{something}\Skin.ini`  　  
 
+　  
 ## 📰 News
 
 
