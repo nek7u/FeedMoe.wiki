@@ -100,6 +100,7 @@ Rainmeter\Skins\FeedMoe
 FEED_URL=https://www.example.com/rss
 ITEM_LINK_SUBSTITUTE=
 ```  
+> 📝 `Rainmeter\Skins\FeedMoe\{something}\Skin.ini`  
 
 **Q: What is this code doing in the `Skin.ini`?**
 ```ini
