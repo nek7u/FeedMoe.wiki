@@ -1,5 +1,11 @@
 [![Windows](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-windows10-11.png)](#) [![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-rainmeter43gt.png)](https://www.rainmeter.net/) [![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-unscalableskin.png)](#) [![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/misc/badge-rss.png)](https://en.wikipedia.org/wiki/RSS)  
 
+* [🌏 General](#-general)
+* [📝 Customizing, Modifying](#-customizing-modifying)
+* [💦 Troubleshooting](#-troubleshooting)
+* [💡 Features](#-features)
+
+　  
 ## 🌏 General
 
 **Q: What is the FeedMoe?**  
