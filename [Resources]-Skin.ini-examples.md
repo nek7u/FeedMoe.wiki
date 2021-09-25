@@ -33,7 +33,7 @@ General, Politics, Business, Health, Science, Sports, Tech, Entertainment, Gamin
 
 > 📝 `Rainmeter\Skins\FeedMoe\{something}\Skin.ini`  
 
-* [📰 News](%5BFAQ%5D-Frequently-asked-questions)
+* [📰 News](#-news)
 * [🐧 Social & Community](#-social--community)
 * [🎦 Video Sharing & Streaming](#-video-sharing--streaming)
 * [💡 Technology](#-technology)
