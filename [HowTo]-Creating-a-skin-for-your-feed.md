@@ -8,7 +8,7 @@ FEED_URL=https://www.example.com/rss
 ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
 ```
 
-3. Execute <kbd>Refresh all</kbd> in the Rainmeter then <kbd>Load</kbd> the `FeedMoe\MyFeed\Skin.ini`  
+3. Execute <kbd>Refresh all</kbd> on the Rainmeter then <kbd>Load</kbd> the `FeedMoe\MyFeed\Skin.ini`  
 </details>
 
 Creating a **`BBC World News`** feed skin  
