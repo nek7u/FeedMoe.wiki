@@ -140,7 +140,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 > :bulb: Specify a font `Family` name. See also [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 
 **Q: In the font settings, `Cascadia Mono` font is selected, but `Segoe UI` font is being applied.**  
-**A:** `Cascadia Mono` font is avairable on Microsoft Windows 11 by default. You can also download the fonts and install them on Windows 10.
+**A:** `Cascadia Mono` font is avairable on Microsoft Windows 11 by default. You may also download the fonts and install them on Windows 10.
 > Cascadia Code, Cascadia Mono | [Document](https://docs.microsoft.com/en-us/windows/terminal/cascadia-code), [Download](https://github.com/microsoft/cascadia-code/releases)  
 
 > :bulb: It seems that `Cascadia Code` and `Cascadia Mono` font file is not located at `C:\Windows\Fonts` on Windows 11  
@@ -162,7 +162,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq04.png)  
 
 **Q: It occasionally got an `error` with Twitter feeds skin.**  
-**A:** The FeedMoe read a Twitter feed via `nitter.net`, and I am grateful for nitter.net's service! If you feel uncomfortable with the `nitter.net`, you can try the `RSS-Bridge` service. See [wiki](https://github.com/nek7u/FeedMoe/wiki/[Resources]-Skin.ini-examples#-social--community) for example.  
+**A:** The FeedMoe read a Twitter feed via `nitter.net`, and I am grateful for nitter.net's service! If you feel uncomfortable with the `nitter.net`, you may try the `RSS-Bridge` service. See [wiki](https://github.com/nek7u/FeedMoe/wiki/[Resources]-Skin.ini-examples#-social--community) for example.  
 
 **Q: How to load a RSS 1.0 feed?**  
 **A:** Right-click the skin, click the `Feed` > `RSS 1.0/RDF`  
@@ -177,7 +177,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 ## 💡 Features
 
 **Q: How do I know the number of topics in the feed?**  
-**A:** Make the `Tooltips` is checked in the context menu, then you can see the number of articles.  
+**A:** Make the `Tooltips` is checked in the context menu, then you will see the number of articles.  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq05.png)  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq06.png)  
 > :bulb: Alternative way  
