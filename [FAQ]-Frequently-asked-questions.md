@@ -152,7 +152,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 > C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.10.2383.0_x64__8wekyb3d8bbwe\CascadiaMono.ttf
 > C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.10.2383.0_x64__8wekyb3d8bbwe\CascadiaMonoItalic.ttf
 > ```
-> Windows Insider Preview Builds: `Windows 11 Pro Version 21H2 (OS Build 22000.194)`
+> Windows Insider Preview Builds: `Windows 11 Pro Version 21H2 (OS Build 22000.194)` 2021-09-16  
 > </details>
 
 　
