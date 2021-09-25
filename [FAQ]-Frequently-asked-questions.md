@@ -143,7 +143,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 **A:** `Cascadia Mono` font is avairable on Microsoft Windows 11 by default. You can also download the fonts and install them on Windows 10.
 > Cascadia Code, Cascadia Mono | [Document](https://docs.microsoft.com/en-us/windows/terminal/cascadia-code), [Download](https://github.com/microsoft/cascadia-code/releases)  
 
-> :bulb: It seems that `Cascadia Code` and `Cascadia Mono` font file is not placed to `C:\Windows\Fonts` on Windows 11  
+> :bulb: It seems that `Cascadia Code` and `Cascadia Mono` font file is not located at `C:\Windows\Fonts` on Windows 11  
 > <details><summary>Cascadia.ttf, CascadiaMono.ttf</summary>
 >
 > ```cmd
