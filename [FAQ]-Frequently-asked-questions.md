@@ -179,9 +179,8 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 ## 💡 Features
 
 **Q: How do I know the number of topics in the feed?**  
-**A:** Make the `Tooltips` is checked in the context menu, then you will see the number of articles.  
+**A:** Right-click the skin, click the `Max items` then you will see the number of articles.  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq05.png)  
-![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq06.png)  
 > :bulb: Alternative way  
 **Right-click** the ![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/Rainmeter_24.png) icon at the bottom-right of the **desktop** > `About`  
 Click the `Skin` tab > select the `FeedMoe\something`, in the right panel you will find the `msItemCount` value (String).  
