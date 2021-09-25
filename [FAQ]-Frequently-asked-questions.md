@@ -28,7 +28,7 @@
 　
 ## 📝 Customizing, Modifying
 
-<details><summary>The FeedMoe skin file tree</summary>
+<details><summary>File tree of a FeedMoe skin</summary>
 
 ```cmd
 Rainmeter\Skins\FeedMoe
