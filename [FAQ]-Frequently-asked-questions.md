@@ -147,10 +147,12 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 > <details><summary>Cascadia.ttf, CascadiaMono.ttf</summary>
 >
 > ```cmd
-> C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe\Cascadia.ttf
-> C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.6.10571.0_x64__8wekyb3d8bbwe\CascadiaMono.ttf
+> C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.10.2383.0_x64__8wekyb3d8bbwe\CascadiaCode.ttf
+> C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.10.2383.0_x64__8wekyb3d8bbwe\CascadiaCodeItalic.ttf
+> C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.10.2383.0_x64__8wekyb3d8bbwe\CascadiaMono.ttf
+> C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.10.2383.0_x64__8wekyb3d8bbwe\CascadiaMonoItalic.ttf
 > ```
-> Windows Insider Preview Builds: `Windows 11 Pro Version 21H2 (OS Build 22000.160)`
+> Windows Insider Preview Builds: `Windows 11 Pro Version 21H2 (OS Build 22000.194)`
 > </details>
 
 　
