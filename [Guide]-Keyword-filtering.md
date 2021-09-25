@@ -32,6 +32,10 @@ ITEM_LINK_SUBSTITUTE=
 FEED_TITLE=
 ITEM_TITLE_SUBSTITUTE=
 ```  
+
+> 📝 `Rainmeter\Skins\FeedMoe\{something}\Skin.ini`  
+
+> :bulb: `Skin.ini` files are encoded as `UTF-16 LE BOM`  
 </details>
 
 　  
