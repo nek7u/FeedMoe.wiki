@@ -17,7 +17,7 @@
 ```
 </details>
 
-**Skin.ini**  
+> 📝 `Rainmeter\Skins\FeedMoe\{something}\Skin.ini`  
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
