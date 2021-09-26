@@ -37,3 +37,28 @@ You can easily change the several settings from the skin context menus with righ
 
 4. Done  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/usage06.png)  
+　  
+> ### Miscellaneous  
+**Light mode**  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr01.png)  
+
+**Appearance** > **Corners radius**  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr02.png)  
+
+**Appearance** > **Header**  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr03.png)  
+
+**Middle-click the Header**  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr04.png)  
+
+**Appearance** > **Bullet symbol**  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr05.png)  
+
+**Appearance** > **Line spacing**  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr06.png)  
+
+**Appearance** > **Transparency** > **100%**  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr08.png)  
+
+**Appearance** > **Transparency** > **100%**, then **Light mode**  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr07.png)  
