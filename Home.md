@@ -27,8 +27,8 @@ SHA256 `63634b6aae97daffff8c575de8859111467451ec0239bd8a18cfd8a70856c3fe`
   * Added: Context menu > Feed > `Stop on error`.  
   * Changed: Displays bullet symbol by default.  
 * 2021-09-21 (YYYY-MM-DD)  
-  * Changed Twitter feed server to nitter.net.  
-  * Added "Open skin folder" to the context menu.  
+  * Changed: Twitter feed server to nitter.net.  
+  * Added: "Open skin folder" to the context menu.  
 
 ### Install & Loading a skin  
 1. If you don't have [Rainmeter](http://www.rainmeter.net/) installed, download and install the [Rainmeter](http://www.rainmeter.net/) application first.
