@@ -147,7 +147,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 > :bulb: Specify a font `Family` name. See also [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 
 **Q: In the font settings, `Cascadia Mono` font is selected, but `Segoe UI` font is being applied.**  
-**A:** `Cascadia Mono` font is avairable on Microsoft Windows 11 by default. You may also download the fonts and install them on Windows 10.
+**A:** `Cascadia Mono` font is bundled with Windows Terminal on Microsoft Windows 11. You might also download the fonts and install them on Windows 10.
 > Cascadia Code, Cascadia Mono | [Document](https://docs.microsoft.com/en-us/windows/terminal/cascadia-code), [Download](https://github.com/microsoft/cascadia-code/releases)  
 
 > :bulb: It seems that `Cascadia Code` and `Cascadia Mono` font files are not located at `C:\Windows\Fonts` on Windows 11  
