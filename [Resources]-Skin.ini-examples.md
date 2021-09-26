@@ -361,6 +361,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ;;
 ;FEED_URL=https://nitter.net/NASA/rss
 ;FEED_URL=https://nitter.net/PlayStation,NintendoAmerica/rss
+;FEED_URL=https://nitter.net/NASA/search/rss?f=tweets&e-replies=on&e-nativeretweets=on
 ;FEED_URL=https://nitter.namazso.eu/NASA/rss
 
 FEED_URL=https://nitter.net/NASA/rss
