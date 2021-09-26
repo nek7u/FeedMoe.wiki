@@ -18,16 +18,17 @@ A [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manua
 - Keyword filtering, URL filtering.
 
 ### Download  
-- [FeedMoe_20210921.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-09-21/FeedMoe_20210921.rmskin) (105 KB, GitHub.com)  
-SHA256 `35748b636599a90230b861ef0a562a20748f94754847fcd3d8ae3e435484e1fb`
+- [FeedMoe_20210926.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-09-26/FeedMoe_20210926.rmskin) (106 KB, GitHub.com)  
+SHA256 `63634b6aae97daffff8c575de8859111467451ec0239bd8a18cfd8a70856c3fe`
 
-### Changelog
-* 2021-09-21 (YYYY-MM-DD)
+### Changelog  
+* 2021-09-26 (YYYY-MM-DD)  
+  * Added: Context menu > Fonts > `Font Italic`.  
+  * Added: Context menu > Feed > `Stop on error`.  
+  * Changed: Displays bullet symbol by default.  
+* 2021-09-21 (YYYY-MM-DD)  
   * Changed Twitter feed server to nitter.net.  
   * Added "Open skin folder" to the context menu.  
-* 2021-03-22
-  * Updated code to improve the performance.  
-  * Changed Twitter feed server nitter.net to alternative server. 
 
 ### Install & Loading a skin  
 1. If you don't have [Rainmeter](http://www.rainmeter.net/) installed, download and install the [Rainmeter](http://www.rainmeter.net/) application first.
