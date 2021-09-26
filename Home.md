@@ -23,8 +23,8 @@ SHA256 `63634b6aae97daffff8c575de8859111467451ec0239bd8a18cfd8a70856c3fe`
 
 ### Changelog  
 * 2021-09-26 (YYYY-MM-DD)  
-  * Added: Context menu > Fonts > `Font Italic`.  
-  * Added: Context menu > Feed > `Stop on error`.  
+  * Added: Context menu > Fonts > **Font Italic**.  
+  * Added: Context menu > Feed > **Stop on error**.  
   * Changed: Displays bullet symbol by default.  
 * 2021-09-21 (YYYY-MM-DD)  
   * Changed: Twitter feed server to nitter.net.  
