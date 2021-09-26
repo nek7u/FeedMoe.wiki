@@ -39,26 +39,26 @@ You can easily change the several settings from the skin context menus with righ
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/usage06.png)  
 　  
 > ### Miscellaneous  
-**Light mode**  
-![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr01.png)  
-
-**Appearance** > **Corners radius**  
-![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr02.png)  
+**Middle-click the Header**  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr04.png)  
 
 **Middle-click the Body**  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr03.png)  
 
-**Middle-click the Header**  
-![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr04.png)  
+**Right-click** > **Light mode**  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr01.png)  
 
-**Appearance** > **Bullet symbol**  
+**Right-click** > **Appearance** > **Corners radius** > **0**  
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr02.png)  
+
+**Right-click** > **Appearance** > **Bullet symbol** > **✤**  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr05.png)  
 
-**Appearance** > **Line spacing**  
+**Right-click** > **Appearance** > **Line spacing** > **10**  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr06.png)  
 
-**Appearance** > **Transparency** > **100%**  
+**Right-click** > **Appearance** > **Transparency** > **100%**  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr08.png)  
 
-**Appearance** > **Transparency** > **100%**, then **Light mode**  
+**Right-click** > **Appearance** > **Transparency** > **100%**, then **Right-click** > **Light mode**  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr07.png)  
