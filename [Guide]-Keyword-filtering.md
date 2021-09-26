@@ -105,7 +105,10 @@ Hide items if the title contains KEYWORDs
 ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:Beta|Dev)\b.*":""
 ```  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/guide/kwflt03.png)  
-
+* misc
+```ini
+ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:arrest|kill|murder)(?:ed|ing|s)?\b.*":""
+```
 　  
 > ### Including topics  
 Show items if the title contains KEYWORDs  
