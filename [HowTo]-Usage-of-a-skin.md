@@ -45,7 +45,7 @@ You can easily change the several settings from the skin context menus with righ
 **Appearance** > **Corners radius**  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr02.png)  
 
-**Appearance** > **Header**  
+**Middle-click the Body**  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr03.png)  
 
 **Middle-click the Header**  
