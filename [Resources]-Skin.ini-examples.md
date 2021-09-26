@@ -360,14 +360,14 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ;; > Public Nitter Instances | https://github.com/zedeus/nitter/wiki/Instances
 ;;
 ;FEED_URL=https://nitter.net/NASA/rss
-;FEED_URL=https://nitter.net/PlayStation,NintendoAmerica/rss
+;FEED_URL=https://nitter.net/NintendoAmerica,PlayStation/rss
 ;FEED_URL=https://nitter.net/NASA/search/rss?f=tweets&e-replies=on&e-nativeretweets=on
 ;FEED_URL=https://nitter.namazso.eu/NASA/rss
 
-FEED_URL=https://nitter.net/NASA/rss
+FEED_URL=https://nitter.net/NintendoAmerica,PlayStation/rss
 ITEM_LINK_SUBSTITUTE="(?si)^https?://[0-9a-z-\.]+?(?:\:\d+)?\/":"https://twitter.com/","(?si)^(?(?!https://(?:[0-9a-z-]+\.)?twitter\.com/).+)":""
 
-FEED_TITLE=NASA@Twitter
+FEED_TITLE=Nintendo,PlayStation@Twitter
 ;; Exclude Retweets
 ;ITEM_TITLE_SUBSTITUTE="^RT by @[\s\S]+":"","\s+":" "
 ;; Include Retweets
