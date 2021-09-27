@@ -22,7 +22,7 @@ Creating a **`BBC World News`** feed skin
 3. **Right-click** the **`FeedMoe`** then **Click** the **`Open folder`**  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/newskin03.png)
 
-4. **Duplicate** the **`News_Google.US`** folder under the same directory  
+4. **Duplicate** the **`News_Google.US`** folder under the same location  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/newskin04.png)
 
 5. **Rename** the **`News_Google.US - Copy`** to **`News_BBC.co.uk`**  
