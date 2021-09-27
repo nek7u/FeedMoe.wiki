@@ -872,7 +872,7 @@ FEED_URL=https://github.com/microsoft.atom
 ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?github\.com/).+)":""
 
 FEED_TITLE=Microsoft@GitHub
-ITEM_TITLE_SUBSTITUTE="\s+":" ", "(?i)microsoft":"M."
+ITEM_TITLE_SUBSTITUTE="\s+":" ", "(?i)microsoft":"MS"
 COLOR_BACKGROUND_HEADER_DARK=D46022
 COLOR_BACKGROUND_HEADER_LIGHT=D46022
 
