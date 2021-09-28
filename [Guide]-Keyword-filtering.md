@@ -52,22 +52,22 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 * You can hide the topics those you don't need.  
 If the Item_Title contains KEYWORDs, the topic will not be displayed.  
 ```ini
-;; Having a word divider like a whitespace. (English language...)
+;; Excluding: Having a word divider like a whitespace. (English language...)
 ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:KEYWORD1|KEYWORD2|KEYWORD3)\b.*":""
 ```  
 ```ini
-;; Doesn't have a word divider. (Japanese language, Chinese language, Thai language)
+;; Excluding: Doesn't have a word divider. (Japanese language, Chinese language, Thai language)
 ITEM_TITLE_SUBSTITUTE="(?si)^.*?(?:KEYWORD1|KEYWORD2|KEYWORD3).*":""
 ```  
 
 * You can see the topics what you are interested in.  
 The topic will be displayed, only if the Item_Title contains KEYWORDs.  
 ```ini
-;; Having a word divider like a whitespace. (English language...)
+;; Including: Having a word divider like a whitespace. (English language...)
 ITEM_TITLE_SUBSTITUTE="(?si)(?(?!.*?\b(?:KEYWORD1|KEYWORD2|KEYWORD3)\b)^.+)":""
 ```  
 ```ini
-;; Doesn't have a word divider. (Japanese language, Chinese language, Thai language)
+;; Includeing: Doesn't have a word divider. (Japanese language, Chinese language, Thai language)
 ITEM_TITLE_SUBSTITUTE="(?si)(?(?!.*?(?:KEYWORD1|KEYWORD2|KEYWORD3))^.+)":""
 ```
 
