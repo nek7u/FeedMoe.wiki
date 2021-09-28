@@ -1,4 +1,4 @@
-> ### Managing the skin
+> ### Mouse actions
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/usage01.png)  
 <details><summary>Animated preview</summary>
 
