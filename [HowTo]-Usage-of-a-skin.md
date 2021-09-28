@@ -54,7 +54,7 @@ You can easily change the several settings from the skin context menus with righ
 **Right-click** > **Appearance** > **Bullet symbol** > **✤**  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr05.png)  
 
-**Right-click** > **Appearance** > **Line spacing** > **10**  
+**Right-click** > **Appearance** > **Line spacing** > **10** (means +10 pixels)  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/bfraftr06.png)  
 
 **Right-click** > **Appearance** > **Transparency** > **100%**  
