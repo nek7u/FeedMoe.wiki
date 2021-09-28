@@ -7,7 +7,7 @@
 
 　  
 > ### Skin context menus
-You can easily change the several settings from the skin context menus with right-clicking on the skin.  
+You can easily change the several settings from the skin context menus with right-clicking.  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/ctxtmenu01.png)  
 <details><summary>Appearance</summary>
 
