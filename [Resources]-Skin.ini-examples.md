@@ -38,7 +38,7 @@ General, Politics, Business, Health, Science, Sports, Tech, Entertainment, Gamin
 * [🖥️ Software & Development](#%EF%B8%8F-software--development)　 
 * [🔖 Misc](#-misc)　  
 
-
+　  
 > 📝 `Rainmeter\Skins\FeedMoe\{something}\Skin.ini`  
 
 > :bulb: `Skin.ini` files are encoded as `UTF-16 LE BOM`  
