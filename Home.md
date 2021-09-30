@@ -18,7 +18,7 @@ A [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manua
 - Keyword filtering, URL filtering.
 
 ### Download  
-- [FeedMoe_20210926.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-10-01/FeedMoe_20211001.rmskin) (106 KB, GitHub.com)  
+- [FeedMoe_20211001.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-10-01/FeedMoe_20211001.rmskin) (106 KB, GitHub.com)  
 SHA256 `8e0356c32be5590dc24a516a95d0a68dec407893a45bcd6fee92266c69211851`
 
 ### Changelog  
