@@ -1,3 +1,9 @@
+* [Google Alerts to feeds](#google-alerts-to-feeds)
+
+　  
+***
+　  
+
 ## Google Alerts to feeds
 How to get an RSS feed from [Google Alerts](https://www.google.com/alerts) 
 > Google Alerts is a content change detection and notification service - [Wikipedia](https://en.wikipedia.org/wiki/Google_Alerts)  
