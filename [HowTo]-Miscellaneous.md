@@ -1,8 +1,6 @@
 * [Google Alerts to feeds](#google-alerts-to-feeds)
 
 　  
-***
-　  
 
 ## Google Alerts to feeds
 How to get an RSS feed from [Google Alerts](https://www.google.com/alerts) 
