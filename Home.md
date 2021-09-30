@@ -18,15 +18,18 @@ A [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manua
 - Keyword filtering, URL filtering.
 
 ### Download  
-- [FeedMoe_20210926.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-09-26/FeedMoe_20210926.rmskin) (106 KB, GitHub.com)  
-SHA256 `63634b6aae97daffff8c575de8859111467451ec0239bd8a18cfd8a70856c3fe`
+- [FeedMoe_20210926.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-10-01/FeedMoe_20211001.rmskin) (106 KB, GitHub.com)  
+SHA256 `8e0356c32be5590dc24a516a95d0a68dec407893a45bcd6fee92266c69211851`
 
 ### Changelog  
-* 2021-09-26 (YYYY-MM-DD)  
+* 2021-10-01 (YYYY-MM-DD)  
+  * Changed: Context menus > Appearance > Bullet symbols 
+  * Chenged: Context menus > Appearance > Line spacing  
+* 2021-09-26  
   * Added: Context menu > Fonts > **Font Italic**.  
   * Added: Context menu > Feed > **Stop on error**.  
   * Changed: Displays bullet symbol by default.  
-* 2021-09-21 (YYYY-MM-DD)  
+* 2021-09-21  
   * Changed: Twitter feed server to nitter.net.  
   * Added: "Open skin folder" to the context menu.  
 
