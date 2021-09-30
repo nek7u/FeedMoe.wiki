@@ -35,8 +35,8 @@ General, Politics, Business, Health, Science, Sports, Tech, Entertainment, Gamin
 * [💡 Technology](#-technology)
 * [🎮 Gaming](#-gaming)
 * [⚽ Sports](#-sports)
-* [🖥️ Software & Development](#%EF%B8%8F-software--development)　  
-　  
+* [🖥️ Software & Development](#%EF%B8%8F-software--development)　 
+* [🔖 Misc](#misc)　  
 
 > 📝 `Rainmeter\Skins\FeedMoe\{something}\Skin.ini`  
 
@@ -1198,7 +1198,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 
 
 　  
-## 🔖Misc
+## 🔖 Misc
 
 
 <details><summary>Google Alerts</summary>
@@ -1218,7 +1218,7 @@ FEED_URL=https://www.google.com/alerts/feeds/01234567890123456789/01234567890123
 ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?google\.com/).+)":""
 
 FEED_TITLE=
-ITEM_TITLE_SUBSTITUTE="</?b>":"","&#39;":"'","\s+":" "
+ITEM_TITLE_SUBSTITUTE="\s+":" ","</?b>":"","&#39;":"'","&lt;":"<","&gt;":">"
 COLOR_BACKGROUND_HEADER_DARK=4F46B2
 COLOR_BACKGROUND_HEADER_LIGHT=D3D1EC
 
