@@ -1216,7 +1216,8 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ;;
 
 FEED_URL=https://www.google.com/alerts/feeds/01234567890123456789/0123456789012345678
-ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?google\.com/).+)":""
+;ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?google\.com/).+)":""
+ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?google\.com/).+)":"","^.+?url=(https?:\/\/[^&]+).*$":"\1","&amp;":"&"
 
 FEED_TITLE=
 ITEM_TITLE_SUBSTITUTE="\s+":" ","</?b>":"","&#39;":"'","&lt;":"<","&gt;":">"
