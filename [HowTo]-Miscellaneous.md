@@ -7,6 +7,9 @@ How to get an RSS feed from Google Alerts
 3. Select a `RSS feed` from the dropdown menu then click on the `Create Alert`
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/gglalert02.png)  
 
+4. Now you will get a RSS feed URL from the icon
+![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/gglalert05.png)  
+
 > :bulb: If you can't select a `RSS feed` then make sure that `Digest` is unchecked in the `settings`.  
 
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/gglalert03.png)  
