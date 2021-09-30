@@ -1218,7 +1218,7 @@ FEED_URL=https://www.google.com/alerts/feeds/01234567890123456789/01234567890123
 ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?google\.com/).+)":""
 
 FEED_TITLE=
-ITEM_TITLE_SUBSTITUTE="</?b>":"","\s+":" "
+ITEM_TITLE_SUBSTITUTE="</?b>":"","&#39;":"'","\s+":" "
 COLOR_BACKGROUND_HEADER_DARK=4F46B2
 COLOR_BACKGROUND_HEADER_LIGHT=D3D1EC
 
