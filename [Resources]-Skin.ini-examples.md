@@ -1197,19 +1197,34 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 </details>
 
 
-<!--　  
+　  
 ## 🔖Misc
-
 
 
 <details><summary>Google Alerts</summary>
 
+> [📖 Google Alerts to feed](https://github.com/nek7u/FeedMoe/wiki/%5BHowTo%5D-Miscellaneous#google-alerts-to-feeds)  
 ```ini
+[Variables]
+@Include1=#@#Variables.inc
+@Include2=#@#lang\#LANG_FILE#
+@Include3=#@#FeedMoe.RSS2.inc
+
 ;;
-;; Google Alerts | https://www.google.com/alerts
-;;
+;; # Google Alerts | https://www.google.com/alerts
 ;;
 
+FEED_URL=https://www.google.com/alerts/feeds/01234567890123456789/0123456789012345678
+ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?google\.com/).+)":""
+
+FEED_TITLE=
+ITEM_TITLE_SUBSTITUTE="</?b>":"","\s+":" "
+COLOR_BACKGROUND_HEADER_DARK=4F46B2
+COLOR_BACKGROUND_HEADER_LIGHT=D3D1EC
+
+ITEM_IMAGE_NODE_ATTRIBUTE=
+ITEM_IMAGE_NODE_NAMESPACE=
+ITEM_IMAGE_NODE_PATH=_
+ITEM_IMAGE_URL_SUBSTITUTE=
 ```
 </details>  
--->
