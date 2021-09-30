@@ -6,7 +6,7 @@
 How to get an RSS feed from [Google Alerts](https://www.google.com/alerts) 
 > Google Alerts is a content change detection and notification service - [Wikipedia](https://en.wikipedia.org/wiki/Google_Alerts)  
 1. Sign into [Google Alerts](https://www.google.com/alerts)  
-2. Enter a search term and click on the `Create Alert`  
+2. Enter a search term and click on the `Show options`  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/gglalert01.png)  
 
 3. Select an `RSS feed` from the dropdown menu then click on the `Create Alert`
