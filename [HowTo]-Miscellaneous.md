@@ -3,7 +3,7 @@
 　  
 
 ## Google Alerts to feeds
-How to get an RSS feed from [Google Alerts](https://www.google.com/alerts) 
+How to generate an RSS feed from [Google Alerts](https://www.google.com/alerts) 
 > Google Alerts is a content change detection and notification service - [Wikipedia](https://en.wikipedia.org/wiki/Google_Alerts)  
 1. Sign into [Google Alerts](https://www.google.com/alerts)  
 2. Enter a search term and click on the `Show options`  
