@@ -1231,5 +1231,34 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```
 </details>  
 
+<details><summary>Google Trends</summary>
+
+```ini
+[Variables]
+@Include1=#@#Variables.inc
+@Include2=#@#lang\#LANG_FILE#
+@Include3=#@#FeedMoe.RSS2.inc
+
+;;
+;; # Google Trends | https://trends.google.com/ | https://trends.google.com/trends/explore
+;;
+;; > rss?geo={US|CA|MX|BR|JP|TW|HK|CN|IN|ID|BD|ES|FR|GB|IT|DE|RU|NG|...}
+;https://trends.google.com/trends/trendingsearches/daily/rss?geo=US
+
+FEED_URL=https://trends.google.com/trends/trendingsearches/daily/rss?geo=US
+ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?google\.com/).+)":""
+
+FEED_TITLE=
+ITEM_TITLE_SUBSTITUTE=
+COLOR_BACKGROUND_HEADER_DARK=63A954
+COLOR_BACKGROUND_HEADER_LIGHT=D8E9D4
+
+ITEM_IMAGE_NODE_ATTRIBUTE=
+ITEM_IMAGE_NODE_NAMESPACE=ht|https://trends.google.com/trends/trendingsearches/daily
+ITEM_IMAGE_NODE_PATH=ht:picture
+ITEM_IMAGE_URL_SUBSTITUTE=
+```
+</details>
+
 　  
 
