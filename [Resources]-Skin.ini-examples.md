@@ -36,7 +36,7 @@ General, Politics, Business, Health, Science, Sports, Tech, Entertainment, Gamin
 * [🎮 Gaming](#-gaming)
 * [⚽ Sports](#-sports)
 * [🖥️ Software & Development](#%EF%B8%8F-software--development)　 
-* [🔖 Misc](#misc)　  
+* [🔖 Misc](#-misc)　  
 
 > 📝 `Rainmeter\Skins\FeedMoe\{something}\Skin.ini`  
 
