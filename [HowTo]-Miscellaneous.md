@@ -1,4 +1,4 @@
-* [Google Alerts to feeds](#google-alerts-to-feeds)
+* [Google Alerts to feeds](#google-alerts-to-rss-feeds)
 
 　  
 
