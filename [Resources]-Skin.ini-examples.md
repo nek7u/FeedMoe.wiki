@@ -1204,7 +1204,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 
 <details><summary>Google Alerts</summary>
 
-> [📖 Google Alerts to feed](https://github.com/nek7u/FeedMoe/wiki/%5BHowTo%5D-Miscellaneous#google-alerts-to-feeds)  
+> [📖 Google Alerts to feed](https://github.com/nek7u/FeedMoe/wiki/%5BHowTo%5D-Miscellaneous#google-alerts-to-rss-feeds)  
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
