@@ -68,7 +68,7 @@ COLOR_BACKGROUND_HEADER_LIGHT=9D0A0E
 |Variable Name|Type　　　　　　|Description　　　　　　　　　　　　　　|Examples　　　　　　|
 |:-|:-|:-|:-|
 |`FEED_URL`|string, <br />**required value**|RSS 2.0/Atom or RSS 1.0 Feed URL|`FEED_URL=https://news.yahoo.com/rss`|
-|`ITEM_LINK_SUBSTITUTE`|string, <br />**blank allowed**|`"pattern":"replacement"`, this value is for security purposes. In this example, it verify the \<link\> address of each \<item\> and if it does not match, the \<item\> will not be displayed. |`ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?yahoo\.com/).+)":""`|
+|`ITEM_LINK_SUBSTITUTE`|string, <br />**blank allowed**|`"pattern":"replacement"`, this value is for security purposes. This example, it verify the \<link\> address of each \<item\> and if it does not match, the \<item\> will not be displayed. |`ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?yahoo\.com/).+)":""`|
 |`FEED_TITLE`|string, <br />**blank allowed**|You can define your own title to the skin header.|`FEED_TITLE=Yahoo! News`|
 |`ITEM_TITLE_SUBSTITUTE`|string, <br />**blank allowed**|`"pattern":"replacement"`, this value is for [keyword filtering](https://github.com/nek7u/FeedMoe/wiki/%5BGuide%5D-Keyword-filtering) or shortening a word. You can hide the topics those you don't need.|`ITEM_TITLE_SUBSTITUTE="(?si)^.*?\b(?:alpha\|beta)\b.*":""`|
 |`COLOR_BACKGROUND_HEADER_DARK`|hexadecimal numbers, <br />**blank allowed**|`[Red:00-FF][Green:00-FF][Blue:00-FF]`, Color for Dark mode theme. **You can't specify decimal colors.** (255,153,0) [convertacolor.com](https://convertacolor.com)|`COLOR_BACKGROUND_HEADER_DARK=FF9900`|
