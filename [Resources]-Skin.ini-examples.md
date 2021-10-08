@@ -366,7 +366,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ;FEED_URL=https://nitter.namazso.eu/NASA/rss
 
 FEED_URL=https://nitter.net/NintendoAmerica,PlayStation/rss
-ITEM_LINK_SUBSTITUTE="(?si)^https?://[0-9a-z-\.]+?(?:\:\d+)?\/":"https://twitter.com/","(?si)^(?(?!https://(?:[0-9a-z-]+\.)?twitter\.com/).+)":""
+ITEM_LINK_SUBSTITUTE="(?si)^https?://(?:[0-9a-z-]+\.){1,}[0-9a-z-]+(?:\:\d+)?\/":"https://twitter.com/","(?si)^(?(?!https://(?:[0-9a-z-]+\.)?twitter\.com/).+)":""
 
 FEED_TITLE=Nintendo,PlayStation@Twitter
 ;; Exclude Retweets
