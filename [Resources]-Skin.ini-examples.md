@@ -215,7 +215,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 
 ;;
 ;; # Yahoo! ニュース | https://news.yahoo.co.jp/
-;; > フィード一覧 | https://news.yahoo.co.jp/rss
+;; > RSS一覧 | https://news.yahoo.co.jp/rss
 ;;
 
 FEED_URL=https://news.yahoo.co.jp/rss/topics/top-picks.xml
