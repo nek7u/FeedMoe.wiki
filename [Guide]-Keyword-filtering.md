@@ -23,7 +23,7 @@ You can hide the topics those you don't need.
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://news.yahoo.com/rss
