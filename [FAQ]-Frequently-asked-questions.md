@@ -142,7 +142,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 **Q: How to use a font in my computer that doesn't be listed on the skin context menu?**  
 **A:** You can change the menu items of the font settings.  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq03.png)  
-1. Open the `FeedMoe\@Resources\lang\en-US.inc` (Your Language file) with text editor
+1. Open the `FeedMoe\@Resources\Languages\en-US.inc` (Your Language file) with text editor
 2. You can modify the `LC_FONT_NAME1` ~ `LC_FONT_NAME5` values.  
 > :bulb: Specify a font `Family` name. See also [Fonts Guide](https://docs.rainmeter.net/tips/fonts-guide/) - Rainmeter Docs  
 
@@ -173,7 +173,7 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 **Q: It occasionally got an `error` with Twitter feeds skin.**  
 **A:** The FeedMoe read a Twitter feed via `nitter.net`, and I am grateful for nitter.net's service! If you feel uncomfortable with the `nitter.net`, you may try the `RSS-Bridge` service. See [wiki](https://github.com/nek7u/FeedMoe/wiki/[Resources]-Skin.ini-examples#-social--community) for example.  
 
-**Q: How to load a RSS 1.0 feed?**  
+**Q: How to load an RSS 1.0 feed?**  
 **A:** Right-click the skin, click the `Feed` > `RSS 1.0/RDF`  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq07.png)  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/faq/faq08.png)  
