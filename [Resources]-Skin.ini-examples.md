@@ -54,7 +54,7 @@ General, Politics, Business, Health, Science, Sports, Tech, Entertainment, Gamin
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -82,7 +82,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -110,7 +110,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -142,7 +142,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -182,7 +182,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -210,7 +210,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -238,7 +238,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://www.newsweekjapan.jp/story/rss.xml
@@ -261,7 +261,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -313,7 +313,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -353,7 +353,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -388,7 +388,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -418,7 +418,7 @@ ITEM_IMAGE_URL_SUBSTITUTE="(?i)^.+\|(https?://.+)$":"\1",'(?si)^(?(?!https?://[^
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://api.flickr.com/services/feeds/photos_public.gne?tags=forest&lang=en-us&format=rss_200
@@ -447,7 +447,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -477,7 +477,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -512,7 +512,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -553,7 +553,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://gizmodo.com/rss
@@ -576,7 +576,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://techcrunch.com/feed/
@@ -599,7 +599,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://www.gizmodo.jp/index.xml
@@ -622,7 +622,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://jp.techcrunch.com/feed/
@@ -651,7 +651,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -691,7 +691,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -721,7 +721,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://www.gamespot.com/feeds/game-news
@@ -744,7 +744,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://kotaku.com/rss
@@ -768,7 +768,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS1.inc
 
 FEED_URL=https://www.gamespark.jp/rss/index.rdf
@@ -791,7 +791,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS1.inc
 
 FEED_URL=https://www.4gamer.net/rss/news_topics.xml
@@ -820,7 +820,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -854,7 +854,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -889,7 +889,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -919,7 +919,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -956,7 +956,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -990,7 +990,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -1021,7 +1021,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -1057,7 +1057,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://www.ghacks.net/category/operating-systems/windows/windows-11/feed/
@@ -1084,7 +1084,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://www.reddit.com/r/Rainmeter/new.xml
@@ -1107,7 +1107,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 FEED_URL=https://forum.rainmeter.net/feed/news
@@ -1132,7 +1132,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -1167,7 +1167,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -1208,7 +1208,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
@@ -1236,7 +1236,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ```ini
 [Variables]
 @Include1=#@#Variables.inc
-@Include2=#@#lang\#LANG_FILE#
+@Include2=#@#Languages\#LANG_FILE#
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
