@@ -49,20 +49,25 @@ Rainmeter\Skins\FeedMoe
 │      SkinWidth.ini
 │      
 ├─@Resources
-│  │  About.txt
-│  │  camera.png
 │  │  FeedMoe.RSS1.inc
 │  │  FeedMoe.RSS2.inc
-│  │  FeedReader.dll.txt
-│  │  image.png
-│  │  refresh.png
+│  │  Rainmeter.inc
 │  │  Script.RSS1.lua
 │  │  Script.RSS2.lua
-│  │  unfold_more.png
 │  │  Variables.inc
-│  │  XmlParser.dll.txt
 │  │  
-│  └─lang
+│  ├─Documents
+│  │      About.txt
+│  │      FeedReader.dll.txt
+│  │      XmlParser.dll.txt
+│  │      
+│  ├─Images
+│  │      camera.png
+│  │      image.png
+│  │      refresh.png
+│  │      unfold_more.png
+│  │      
+│  └─Languages
 │          en-US.inc
 │          ja-JP.inc
 │          
