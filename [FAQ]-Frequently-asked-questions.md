@@ -177,6 +177,8 @@ ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
 
 **Q: It occasionally got an `error` with Twitter feeds skin.**  
 **A:** The FeedMoe read a Twitter feed via `nitter.net`, and I am grateful for nitter.net's service! If you feel uncomfortable with the `nitter.net`, you may try the `RSS-Bridge` service. See [wiki](https://github.com/nek7u/FeedMoe/wiki/[Resources]-Skin.ini-examples#-social--community) for example.  
+> Nitter | [Public Nitter Instances](https://github.com/zedeus/nitter/wiki/Instances)  
+> RSS-Bridge | [Public hosts](https://github.com/RSS-Bridge/rss-bridge/wiki/Public-hosts)  
 
 **Q: How to load an RSS 1.0 feed?**  
 **A:** Right-click the skin, click the `Feed` > `RSS 1.0/RDF`  
