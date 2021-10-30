@@ -14,6 +14,7 @@ ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
 　  
 
 **Creating a `BBC World News` feed skin**  
+
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/newskin01.png)  
 
 1. **Click** the ![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/Rainmeter_24.png) icon at the bottom-right of the **desktop**.  
