@@ -18,11 +18,13 @@ A [Rainmeter](http://www.rainmeter.net/) [skin](https://docs.rainmeter.net/manua
 - Keyword filtering, URL filtering.
 
 ### Download  
-- [FeedMoe_20211001.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-10-01/FeedMoe_20211001.rmskin) (106 KB, GitHub.com)  
-SHA256 `8e0356c32be5590dc24a516a95d0a68dec407893a45bcd6fee92266c69211851`
+- [FeedMoe_2021-11-01.rmskin](https://github.com/nek7u/FeedMoe/releases/download/2021-11-01/FeedMoe_2021-11-01.rmskin) (99 KB, GitHub.com)  
+SHA256 `1f5b43fcd5c8e598152ab35f84efbad5a8f9c0b55b13c4565e1b9668b2e7a5d3`
 
 ### Changelog  
-* 2021-10-01 (YYYY-MM-DD)  
+* 2021-11-01 (YYYY-MM-DD)  
+  * Changed: Some resource files are organized  
+* 2021-10-01  
   * Changed: Context menus > Appearance > Bullet symbols 
   * Chenged: Context menus > Appearance > Line spacing  
 * 2021-09-26  
