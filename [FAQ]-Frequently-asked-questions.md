@@ -138,7 +138,7 @@ ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?example\.com/).+)":""
 ```  
 The value `example.com` is modifyed to `example\.com`, `.` needs to be escaped with `\` as a regular expression.  
 
-**Q: How to manage a `Keyword filtering`?**  
+**Q: How to deal with a `Keyword filtering`?**  
 **A:** See [wiki](https://github.com/nek7u/FeedMoe/wiki/[Guide]-Keyword-filtering)    
 ```ini
 ITEM_TITLE_SUBSTITUTE="pattern":"replacement"
