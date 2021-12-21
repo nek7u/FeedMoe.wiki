@@ -82,7 +82,7 @@ COLOR_BACKGROUND_HEADER_LIGHT=9D0A0E
 </details>  
 
 
-8. **Save** the `Skin.ini` file and exit the editor  
+8. **Save** the `Skin.ini` file and close the editor  
 ![](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/howto/newskin07.png)  
 
 9. **Click** the ![Rainmeter](https://raw.githubusercontent.com/nek7u/FeedMoe/master/w/images/rainmeter/Rainmeter_24.png) icon at the bottom-right of the **desktop**.  
