@@ -617,29 +617,6 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
 ```
 </details>
 
-<details><summary>TechCrunch Japan</summary>
-
-```ini
-[Variables]
-@Include1=#@#Variables.inc
-@Include2=#@#Languages\#LANG_FILE#
-@Include3=#@#FeedMoe.RSS2.inc
-
-FEED_URL=https://jp.techcrunch.com/feed/
-ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?techcrunch\.com/).+)":""
-
-FEED_TITLE=
-ITEM_TITLE_SUBSTITUTE=
-COLOR_BACKGROUND_HEADER_DARK=52933B
-COLOR_BACKGROUND_HEADER_LIGHT=52933B
-
-ITEM_IMAGE_NODE_ATTRIBUTE=url
-ITEM_IMAGE_NODE_NAMESPACE=media|http://search.yahoo.com/mrss/
-ITEM_IMAGE_NODE_PATH=media:thumbnail
-ITEM_IMAGE_URL_SUBSTITUTE='(?si)^(?(?!https?:\/\/[^\s"<>]+$).+)':""
-```
-</details>
-
 
 　  
 ## 🎮 Gaming
