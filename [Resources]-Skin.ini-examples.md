@@ -393,7 +393,7 @@ ITEM_IMAGE_URL_SUBSTITUTE='(?si).*?<img[^>]*src="([^"]*).+':"\1",'(?si)^.+?"(htt
 
 ;;
 ;; # Twitter to feed via RSS-Bridge
-;; > Public hosts | https://github.com/RSS-Bridge/rss-bridge/wiki/Public-hosts
+;; > Public hosts | https://rss-bridge.github.io/rss-bridge/General/Public_Hosts.html
 ;;
 ;FEED_URL=https://bridge.easter.fr/?action=display&bridge=Twitter&context=By+username&u=NASA&norep=on&noretweet=on&nopinned=on&nopic=on&format=Mrss
 ;FEED_URL=https://rss-bridge.snopyta.org/?action=display&bridge=Twitter&context=By+username&u=NASA&norep=on&noretweet=on&nopinned=on&nopic=on&format=Mrss
