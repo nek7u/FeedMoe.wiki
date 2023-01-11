@@ -7,6 +7,6 @@
 
 > 🌱 [FeedMoe](https://forum.rainmeter.net/viewtopic.php?t=33918) - Rainmeter Forum  
 
-> 🌱 [OneTicker](https://forum.rainmeter.net/viewtopic.php?t=41776) - Rainmeter Forum  
+> 🌱 [OneTicker](https://forum.rainmeter.net/viewtopic.php?t=41776): Web feed, Weather, Date and Time, Local text file in OneTicker. - Rainmeter Forum  
 
 ### [![](https://github.com/nek7u/FeedMoe/blob/master/w/images/misc/arrow_up.svg) PAGE TOP](#)  
