@@ -900,16 +900,16 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 @Include3=#@#FeedMoe.RSS2.inc
 
 ;;
-;; # tratail | https://teratail.com | for Japanese language | タグ一覧 | https://teratail.com/tags
+;; # tratail | https://teratail.com | for Japanese language | タグ一覧 | https://teratail.com/tags | https://teratail.com/rss-feed
 ;;
 ;; JavaScript
-;FEED_URL=https://teratail.com/rss/feed/all/5
+;FEED_URL=https://teratail.com/api/feed/hot?tags=JavaScript
 ;; Python
-;FEED_URL=https://teratail.com/rss/feed/all/7
+;FEED_URL=https://teratail.com/api/feed/hot?tags=Python
 ;; Google Apps Script
-;FEED_URL=https://teratail.com/rss/feed/all/179
+;FEED_URL=https://teratail.com/feed/hot?tags=Google+Apps+Script
 
-FEED_URL=https://teratail.com/rss/feed/all/5
+FEED_URL=https://teratail.com/api/feed/hot?tags=JavaScript
 ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://(?:[0-9a-z-]+\.)?teratail\.com/).+)":""
 
 FEED_TITLE=Javascript@teratail.com
