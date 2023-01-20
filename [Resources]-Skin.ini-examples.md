@@ -267,7 +267,7 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ;;
 ;; # Google News | https://news.google.com/
 ;;
-;FEED_URL=https://news.google.com/rss?hl=en-US&gl=en-US&ceid=US:en
+;FEED_URL=https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en
 ;FEED_URL=https://news.google.com/rss?hl=es-419&gl=MX&ceid=MX:es-419
 ;FEED_URL=https://news.google.com/rss?hl=pt-BR&gl=BR&ceid=BR:pt-419
 ;FEED_URL=https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en
@@ -283,8 +283,8 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ;FEED_URL=https://news.google.com/rss?hl=en-NG&gl=NG&ceid=NG:en
 ;ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://news\.google\.com/).+)":""
 ;
-;FEED_URL=https://news.google.com/rss/search?hl=en-US&gl=en-US&ceid=US:en&q="Windows 11"
-;FEED_URL=https://news.google.com/rss/search?hl=en-US&gl=en-US&ceid=US:en&q=Security+site:microsoft.com
+;FEED_URL=https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q="Windows 11"
+;FEED_URL=https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=Security+site:microsoft.com
 ;ITEM_LINK_SUBSTITUTE=
   
 FEED_URL=https://news.google.com/rss?hl=zh-CN&gl=CN&ceid=CN:zh-Hans
@@ -939,15 +939,15 @@ ITEM_IMAGE_URL_SUBSTITUTE=
 ;;
 ;; # Google News | https://news.google.com
 ;;
-;FEED_URL=https://news.google.com/rss?hl=en-US&gl=en-US&ceid=US:en
+;FEED_URL=https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en
 ;FEED_URL=https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en
 ;FEED_URL=https://news.google.com/rss?hl=ja&gl=JP&ceid=JP:ja
 ;ITEM_LINK_SUBSTITUTE="(?si)^(?(?!https://news\.google\.com/).+)":""
 ;
-;FEED_URL=https://news.google.com/rss/search?hl=en-US&gl=en-US&ceid=US:en&q="Windows 11"
+;FEED_URL=https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q="Windows 11"
 ;ITEM_LINK_SUBSTITUTE=
 
-FEED_URL=https://news.google.com/rss/search?hl=en-US&gl=en-US&ceid=US:en&q="Windows 11"
+FEED_URL=https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q="Windows 11"
 ITEM_LINK_SUBSTITUTE=
 
 FEED_TITLE=
